@@ -10,7 +10,7 @@ test.describe('Sauce Demo - UI regression', () => {
   test('invalid password displays an actionable error', async ({ loginPage, page }) => {
     await loginPage.open();
     await loginPage.login('standard_user', 'wrong-password');
-    await expect(page.getByTestId('error')).toContainText('Username and password do not match');
+    await expect(loginPage.errorMessage).toContainText('Username and password do not match any user in this service');
   });
 
   test('user can add a product to the cart', async ({ loginPage, inventoryPage, page }) => {
