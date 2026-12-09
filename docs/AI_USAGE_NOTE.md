@@ -1,0 +1,3 @@
+# Note: Use of AI tools
+
+I used an AI assistant as a development aid to help outline the framework structure, draft reusable TypeScript examples, and review the test design. I treated generated suggestions as a starting point rather than verified output. I reviewed the locators, assertions, API request flow, configuration, and CI steps; adjusted the code to match Playwright conventions; and documented the intentionally flaky example and its remediation. I would validate all generated code locally, inspect traces and reports, and confirm behavior against the live test applications before submitting it. No credentials, customer data, or confidential company information were shared with the AI tool.
